@@ -1,4 +1,4 @@
-Movie & Episode scrobbling based on title and year matching is inherently error prone. To maximize accuracy when scrobbling from non Kodi library videos, addons can set a window property called "script.trakt.ids" on window 10000 describing the ids of the video being played.
+Movie & Episode scrobbling based on title and year matching is inherently error prone. To maximize accuracy when scrobbling from non-library videos, addons can set a window property called "script.trakt.ids" on window 10000 describing the ids of the video being played.
 
 The structure of this window property must be a json encoded string matching the structure of an "ids" trakt API object. The structure of the "ids" object is shown as part of the [Trakt standard media objects](http://docs.trakt.apiary.io/#introduction/standard-media-objects). 
 
