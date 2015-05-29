@@ -19,4 +19,4 @@ Example code:
     ids = json.dumps({u'tmdb': 264660, u'imdb': u'tt0470752', u'slug': u'ex-machina-2014', u'trakt': 163375})
     xbmcgui.Window(10000).setProperty('script.trakt.ids', ids)
 
-If this property is not set before playback, the trakt add-on will fallback to title and year matching if the user has enabled the option to do so in the Scrobbling tab of Trakt add-on settings.
+If this property is not set before playback, the Trakt add-on will fallback to title and year matching if the user has enabled the option to do so in the Scrobbling tab of Trakt add-on settings. The Trakt addon will automatically reset the value of this property any time playback ends or stops.
