@@ -2,7 +2,15 @@ Movie & Episode scrobbling based on title and year matching is inherently error 
 
 The structure of this window property must be a json encoded string matching the structure of an "ids" trakt API object. The structure of the "ids" object is shown as part of the [Trakt standard media objects](http://docs.trakt.apiary.io/#introduction/standard-media-objects). 
 
-Example "ids" object:
+"ids" object examples (worst to best):
+
+    {u'tmdb': 264660}
+    {u'tvdb': 121361}
+    {u'imdb': u'tt0470752'}
+    {u'slug': u'ex-machina-2014'}
+    {'trakt': 163375}
+
+One or all id values can be included as well:
 
     {u'tmdb': 264660, u'imdb': u'tt0470752', u'slug': u'ex-machina-2014', u'trakt': 163375}
 
