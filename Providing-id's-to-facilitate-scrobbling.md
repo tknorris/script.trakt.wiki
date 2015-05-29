@@ -8,7 +8,7 @@ The structure of this window property must be a json encoded string matching the
     {u'tvdb': 121361}
     {u'imdb': u'tt0470752'}
     {u'slug': u'ex-machina-2014'}
-    {'trakt': 163375}
+    {u'trakt': 163375}
 
 One or all id values can be included at the same time:
 
